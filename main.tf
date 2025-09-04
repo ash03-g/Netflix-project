@@ -28,7 +28,7 @@ resource "aws_instance" "EC2" {
 count = 4
   ami                    = var.ami
   instance_type          = var.instance_type
-  key_pair               = var.key_pair
+  key_name               = var.key_pair
   vpc_security_group_ids = ["sg-0bee672f2eaf1aebf"]
 
   tags = {
