@@ -12,7 +12,7 @@ variable "ami" {
   default = "ami-02d26659fd82cf299"
 }
 
-variable "Instance_type" {
+variable "instance_type" {
   default = "t2.micro"
 }
 
