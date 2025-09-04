@@ -1,4 +1,4 @@
-provider {
+provider "aws" {
   region = var.aws
 }
 
@@ -24,7 +24,7 @@ variable "instance_name" {
   default = ["Jenkins", "Tomcat-1", "Tomcat-2", "Monitoring Server"]
 }
 
-resources "aws_instance" "EC2" {
+resource "aws_instance" "EC2" {
 count = 4
   ami                    = var.ami
   instance_type          = var.instance_type
